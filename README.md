@@ -42,3 +42,6 @@ Hybrid retrieval and RRF fusion work. Reranking and generation are built but unw
 ## Visual (optional)
 
 ColQwen2.5 image retrieval via ColPali. Requires `colpali-engine` plus the 8GB `vidore/colqwen2-v1.0` model. Skip for text-only use.
+
+## Project notes
+- 2026-12-10: clarified setup and usage notes
