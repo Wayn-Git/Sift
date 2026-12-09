@@ -45,3 +45,4 @@ ColQwen2.5 image retrieval via ColPali. Requires `colpali-engine` plus the 8GB `
 
 ## Project notes
 - 2026-12-10: clarified setup and usage notes
+- 2026-12-10: clarified setup and usage notes
